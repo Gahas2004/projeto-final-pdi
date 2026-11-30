@@ -24,7 +24,7 @@ Bibliotecas: TensorFlow/Keras, scikit-learn, NumPy, Pandas, Matplotlib, Seaborn,
 
 ## Links
 - Repositório: https://github.com/Gahas2004/projeto-final-pdi
-- Vídeo de apresentação: https://github.com/Gahas2004/projeto-final-pdi/blob/main/Video_Projeto_Final_Gabriel.mp4
+- Vídeo de apresentação: https://github.com/Gahas2004/projeto-final-pdi/blob/main/Video_Projeto_Final_Gabriel.mp4 | https://drive.google.com/file/d/1NwM_JTrMQrQdRf6TWDgJh1lnxlipYRvm/view?usp=sharing
 - Dataset: https://www.kaggle.com/datasets/gpiosenka/coffee-bean-dataset-resized-224-x-224
 
 ## Resultados (conjunto de teste)
