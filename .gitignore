@@ -1,0 +1,5 @@
+*.h5
+*.zip
+dataset/
+datasets/
+.ipynb_checkpoints/
